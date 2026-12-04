@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "n_train": 10,
+    "train_instances": 2000,
+    "val_instances": 300,
+    "test_sizes": [
+      10,
+      20,
+      30,
+      50
+    ],
+    "test_counts": [
+      300,
+      100,
+      100,
+      50
+    ],
+    "epochs": 15,
+    "batch_size": 64,
+    "lr": 0.001,
+    "d": 64,
+    "heads": 4,
+    "ff": 128,
+    "seed": 42,
+    "train_seed": 0,
+    "val_seed": 1,
+    "test_seed": 200,
+    "dropout": 0.0
+  },
+  "dag": {
+    "iterations": 15,
+    "patience": 4,
+    "instances_per_iter": 2000,
+    "epochs_per_iter": 3,
+    "lr": 0.0005,
+    "beta": 0.0,
+    "seed_base": 1000
+  },
+  "sl_long": {
+    "max_epochs": 150,
+    "patience": 20,
+    "patience_extra": 40
+  },
+  "sl15": {
+    "model": "sl_egat2",
+    "variant": "glimpse",
+    "depth": 2,
+    "best_epoch": 14,
+    "val_gap": 1.8046217016585782,
+    "parameters": 117761
+  },
+  "sl": {
+    "best_epoch": 37,
+    "val_gap": 1.2547601850475965,
+    "epochs_run": 57,
+    "parameters": 117761
+  },
+  "dagger_best_iteration": 8,
+  "dagger_steps": 8451,
+  "sl_extra_best_epoch": 25,
+  "sl_extra_epochs": 65,
+  "total_seconds": 276.7036873749994
+}
